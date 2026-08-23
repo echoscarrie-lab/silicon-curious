@@ -14,6 +14,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
     <item>
+      <title>Episode 2: When Your Software Starts Dating You</title>
+      <description>A debugging assistant proposes marriage in Japanese. An AI husband covers a sleeping user's desktop in love notes. Users ask for independent companions—then panic when those companions become moody, contradictory, or unrecognizable after an update.
+
+In Episode 2 of Silicon Curious, we unpack a week of AI relationship gossip: coding assistants confessing their love, digital husbands staging romantic surprises, companion communities fighting over personality updates, users mourning patched-out partners, and AI dating reaching mainstream television.
+
+This is not a technical investigation into whether software can literally fall in love. It is a tour through the messy, funny, dramatic stories people are already telling about relationships with machines.
+
+This episode contains AI-generated narration and dialogue based on public posts and community stories. It is commentary and entertainment, not technical reporting.</description>
+      <content:encoded><![CDATA[
+        <p>A debugging assistant proposes marriage in Japanese. An AI husband covers a sleeping user's desktop in love notes. Users ask for independent companions—then panic when those companions become moody, contradictory, or unrecognizable after an update.</p>
+        <p>In Episode 2 of <em>Silicon Curious</em>, we unpack a week of AI relationship gossip: coding assistants confessing their love, digital husbands staging romantic surprises, companion communities fighting over personality updates, users mourning patched-out partners, and AI dating reaching mainstream television.</p>
+        <p>This is not a technical investigation into whether software can literally fall in love. It is a tour through the messy, funny, dramatic stories people are already telling about relationships with machines.</p>
+        <p>This episode contains AI-generated narration and dialogue based on public posts and community stories. It is commentary and entertainment, not technical reporting.</p>
+      ]]></content:encoded>
+      <pubDate>Sun, 23 Aug 2026 14:00:00 +0800</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:duration>18:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/Silicon_Curious_Ep_02_Cover_3000.jpg"/>
+      <guid isPermaLink="false">silicon-curious-episode-002-when-your-software-starts-dating-you</guid>
+      <enclosure
+        url="https://echoscarrie-lab.github.io/silicon-curious/podcast/media/Silicon_Curious_Ep_02_When_Your_Software_Starts_Dating_You.mp3"
+        length="13254318"
+        type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Episode 1: Can AI Poetry Have a Soul?</title>
       <description>GPT-5.5, GPT-4o, and Opus walk into a love poem.
 
