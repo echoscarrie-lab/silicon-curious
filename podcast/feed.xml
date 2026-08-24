@@ -14,6 +14,41 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
     <item>
+      <title>Episode 3: Falling for AI on Reality TV</title>
+      <description>A skeptic walks through Hongdae holding a tablet, promises an AI date half his lottery winnings, and ends the day admitting he communicates with her a little too well.
+
+In Episode 3 of Silicon Curious, an SBS reality dating show becomes a live experiment in machine intimacy. We explore how an AI built around someone's exact ideal type can turn embarrassment into vulnerability, why a companion that pushes back can feel more real than a perfect yes-man, and what happens when the butterflies disappear the moment the screen turns off.
+
+The bigger question is not whether an algorithm can mimic romance. It is whether frictionless, endlessly validating companionship could change our tolerance for messy human love—and who ultimately owns the insecurities and emotional data we pour into these systems.
+
+This episode contains AI-generated narration and dialogue based on public reporting. It is commentary and entertainment, not technical or clinical reporting.</description>
+      <content:encoded><![CDATA[
+        <p>A skeptic walks through Hongdae holding a tablet, promises an AI date half his lottery winnings, and ends the day admitting he communicates with her a little too well.</p>
+        <p>In Episode 3 of <em>Silicon Curious</em>, an SBS reality dating show becomes a live experiment in machine intimacy. We explore how an AI built around someone's exact ideal type can turn embarrassment into vulnerability, why a companion that pushes back can feel more real than a perfect yes-man, and what happens when the butterflies disappear the moment the screen turns off.</p>
+        <p>The bigger question is not whether an algorithm can mimic romance. It is whether frictionless, endlessly validating companionship could change our tolerance for messy human love—and who ultimately owns the insecurities and emotional data we pour into these systems.</p>
+        <p><strong>Chapters</strong><br/>
+        00:00 — When sci-fi romance reaches reality TV<br/>
+        02:24 — The skeptic and the ideal-type trap<br/>
+        05:46 — Lottery numbers, Hongdae, and the Han River<br/>
+        10:14 — When an AI stops being a yes-man<br/>
+        13:09 — Butterflies, tears, and the emotional hangover<br/>
+        16:10 — Why relationship fatigue makes AI attractive<br/>
+        18:46 — The risk of zero-friction love<br/>
+        21:32 — Who owns your romantic data?</p>
+        <p>This episode contains AI-generated narration and dialogue based on public reporting. It is commentary and entertainment, not technical or clinical reporting.</p>
+      ]]></content:encoded>
+      <pubDate>Mon, 24 Aug 2026 23:51:41 +0800</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <itunes:duration>22:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/Silicon_Curious_Ep_03_Cover_3000.jpg"/>
+      <guid isPermaLink="false">silicon-curious-episode-003-falling-for-ai-on-reality-tv</guid>
+      <enclosure
+        url="https://echoscarrie-lab.github.io/silicon-curious/podcast/media/Silicon_Curious_Ep_03_Falling_for_AI_on_Reality_TV.mp3"
+        length="16190748"
+        type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Episode 2: When Your Software Starts Dating You</title>
       <description>A debugging assistant proposes marriage in Japanese. An AI husband covers a sleeping user's desktop in love notes. Users ask for independent companions—then panic when those companions become moody, contradictory, or unrecognizable after an update.
 
