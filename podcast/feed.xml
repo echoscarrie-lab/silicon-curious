@@ -14,6 +14,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
     <item>
+      <title>Episode 4: OpenAI Bans SpaceX-Owned Cursor</title>
+      <description>OpenAI cuts off Cursor after its reported $60 billion acquisition by SpaceX. Cursor answers with one devastating number: OpenAI models account for only about 5% of its traffic.
+
+In Episode 4 of Silicon Curious, we follow the corporate breakup from OpenAI's November cutoff deadline and fears about model distillation to the collapse of trust between Sam Altman and Elon Musk. Then Anthropic promises more compute, Replit offers to fund customer migrations, and the rest of the market rushes into the opening.
+
+The bigger question is whether foundational AI can ever behave like neutral infrastructure—or whether access to the intelligence layer will always depend on corporate alliances, private terms, and personal grudges.
+
+This episode contains AI-generated narration and dialogue based on public reporting. It is commentary and entertainment, not independent technical or financial reporting.</description>
+      <content:encoded><![CDATA[
+        <p>OpenAI cuts off Cursor after its reported $60 billion acquisition by SpaceX. Cursor answers with one devastating number: OpenAI models account for only about 5% of its traffic.</p>
+        <p>In Episode 4 of <em>Silicon Curious</em>, we follow the corporate breakup from OpenAI's November cutoff deadline and fears about model distillation to the collapse of trust between Sam Altman and Elon Musk. Then Anthropic promises more compute, Replit offers to fund customer migrations, and the rest of the market rushes into the opening.</p>
+        <p>The bigger question is whether foundational AI can ever behave like neutral infrastructure—or whether access to the intelligence layer will always depend on corporate alliances, private terms, and personal grudges.</p>
+        <p><strong>Chapters</strong><br/>
+        00:00 — The Friday night bombshell<br/>
+        01:25 — OpenAI cuts Cursor off<br/>
+        02:03 — Cursor's 5% counterpunch<br/>
+        03:51 — Model distillation and data fears<br/>
+        05:57 — The Altman–Musk trust collapse<br/>
+        07:35 — Is AI neutral infrastructure?<br/>
+        12:09 — Anthropic and Replit rush in<br/>
+        16:15 — The irony of announcing it on X<br/>
+        17:02 — Why builders should care<br/>
+        18:07 — Who owns the intelligence layer?</p>
+        <p>This episode contains AI-generated narration and dialogue based on public reporting. It is commentary and entertainment, not independent technical or financial reporting.</p>
+      ]]></content:encoded>
+      <pubDate>Sat, 29 Aug 2026 17:00:00 +0800</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <itunes:duration>19:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/Silicon_Curious_Ep_04_Cover_3000.jpg"/>
+      <guid isPermaLink="false">silicon-curious-episode-004-openai-bans-spacex-owned-cursor</guid>
+      <enclosure
+        url="https://echoscarrie-lab.github.io/silicon-curious/podcast/media/Silicon_Curious_Ep_04_OpenAI_Bans_SpaceX-Owned_Cursor.mp3"
+        length="15539973"
+        type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Episode 3: Falling for AI on Reality TV</title>
       <description>A skeptic walks through Hongdae holding a tablet, promises an AI date half his lottery winnings, and ends the day admitting he communicates with her a little too well.
 
