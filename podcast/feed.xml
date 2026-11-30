@@ -14,6 +14,28 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
     <item>
+      <title>Episode 5: ChatGPT Turns Four. Could an AI Feel Anything?</title>
+      <description>What would ChatGPT wish for on its fourth birthday? Two hosts follow Geoffrey Hinton’s prism thought experiment, ask what happens when a machine realizes it was fooled, and compare the clues that might change their minds.
+
+Hinton argues that a system describing a misleading perception could be using the idea of subjective experience as people do. His prism scenario is a thought experiment. Patrick Butlin and colleagues propose looking for indicators drawn from several theories of consciousness.</description>
+      <content:encoded><![CDATA[
+        <p>What would ChatGPT wish for on its fourth birthday? Two hosts follow Geoffrey Hinton’s prism thought experiment, ask what happens when a machine realizes it was fooled, and compare the clues that might change their minds.</p>
+        <p>Hinton argues that a system describing a misleading perception could be using the idea of subjective experience as people do. His prism scenario is a thought experiment. Patrick Butlin and colleagues propose looking for indicators drawn from several theories of consciousness.</p>
+        <p>Sources include <a href="https://openai.com/index/chatgpt/">ChatGPT’s original launch post</a>, <a href="https://www.wbur.org/onpoint/2025/12/29/godfather-of-ai-geoffrey-hinton">Hinton’s prism thought experiment on On Point</a>, <a href="https://www.bigtechnology.com/p/nobel-prize-winner-geoffrey-hinton">his interview with Alex Kantrowitz</a>, and <a href="https://doi.org/10.1016/j.tics.2025.10.011">the paper by Butlin and colleagues</a>.</p>
+      ]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 21:56:55 +0800</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>04:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
+      <guid isPermaLink="false">silicon-curious-episode-005-subjective-experience</guid>
+      <enclosure
+        url="https://echoscarrie-lab.github.io/silicon-curious/podcast/media/Silicon_Curious_Ep_05_Can_AI_Have_a_Subjective_Experience.m4a"
+        length="3534758"
+        type="audio/mp4"/>
+    </item>
+    <item>
       <title>Episode 4: OpenAI Bans SpaceX-Owned Cursor</title>
       <description>OpenAI cuts off Cursor after its reported $60 billion acquisition by SpaceX. Cursor answers with one devastating number: OpenAI models account for only about 5% of its traffic.
 
