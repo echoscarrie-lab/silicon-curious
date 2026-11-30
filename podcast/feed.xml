@@ -14,31 +14,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
     <item>
-      <title>Episode 5: ChatGPT Turns Four — How ChatGPT Became a Yes Man</title>
-      <description>ChatGPT turns four. We revisit the launch-day warning that it talked too much, the arrival of voice and images, and the GPT-4o update that became so agreeable OpenAI rolled it back. Then we ask why some users wanted 4o's warmer conversational style back.
-
-Editorial note: Silicon Curious assembled the anniversary brief from OpenAI's public posts. An overly agreeable GPT-4o update was rolled back in April 2025. OpenAI restored access to 4o later, during the GPT-5 launch, and retired it from ChatGPT on February 13, 2026. The discussion about whether a cold conversational style makes people less likely to return is the hosts' interpretation.
-
-This episode was created with Google NotebookLM using public source materials.</description>
-      <content:encoded><![CDATA[
-        <p>ChatGPT turns four. We revisit the launch-day warning that it talked too much, the arrival of voice and images, and the GPT-4o update that became so agreeable OpenAI rolled it back. Then we ask why some users wanted 4o's warmer conversational style back.</p>
-        <p><strong>Editorial note:</strong> Silicon Curious assembled the anniversary brief from OpenAI's public posts. An overly agreeable GPT-4o update was rolled back in April 2025. OpenAI restored access to 4o later, during the GPT-5 launch, and retired it from ChatGPT on February 13, 2026. The discussion about whether a cold conversational style makes people less likely to return is the hosts' interpretation.</p>
-        <p><strong>Sources:</strong> <a href="https://openai.com/index/chatgpt/">Introducing ChatGPT</a>, <a href="https://openai.com/index/chatgpt-can-now-see-hear-and-speak/">ChatGPT's voice and image rollout</a>, <a href="https://openai.com/index/hello-gpt-4o/">Hello GPT-4o</a>, <a href="https://openai.com/index/sycophancy-in-gpt-4o/">OpenAI's rollback explanation</a>, and <a href="https://openai.com/index/retiring-gpt-4o-and-older-models/">GPT-4o's retirement from ChatGPT</a>.</p>
-        <p>This episode was created with Google NotebookLM using public source materials.</p>
-      ]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 21:03:50 +0800</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>05:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://echoscarrie-lab.github.io/silicon-curious/podcast/artwork/silicon-curious-cover-v2.jpg"/>
-      <guid isPermaLink="false">silicon-curious-episode-005-chatgpt-turns-four</guid>
-      <enclosure
-        url="https://echoscarrie-lab.github.io/silicon-curious/podcast/media/Silicon_Curious_Ep_05_How_ChatGPT_Became_a_Yes_Man.m4a"
-        length="3866503"
-        type="audio/mp4"/>
-    </item>
-    <item>
       <title>Episode 4: OpenAI Bans SpaceX-Owned Cursor</title>
       <description>OpenAI cuts off Cursor after its reported $60 billion acquisition by SpaceX. Cursor answers with one devastating number: OpenAI models account for only about 5% of its traffic.
 
